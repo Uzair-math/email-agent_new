@@ -1,5 +1,5 @@
 # email_agent_groq.py
-
+# Email Agent using Groq or Gemini AI to draft replies
 import os
 import base64
 from email.message import EmailMessage
